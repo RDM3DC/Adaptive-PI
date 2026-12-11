@@ -181,3 +181,10 @@ Nine-Point Circle GeneralizationDefine an adaptive π nine-point curve. Where is
 Projective Cross-Ratio DriftQuantify how cross-ratios of four collinear points deform under πₐ corrections. Can we prove bounded distortion?
 
 Cyclic Quadrilateral AnglesClassical: opposite angles sum to 180°. Adaptive π: do they sum to πₐ + O(K)? How uniform is the correction across fields?
+
+
+## AMG relative-metric research notation (2026-12-11)
+
+For two SPD metrics g,h, S_g=(g^{-1}h)^{1/2}, M_g=log S_g and Pi_a^rel=pi exp(M_g) define a qualified relative-metric branch, separate from historical scalar pi_a and optical Pi_a=pi J/r. This does not replace classical pi, alter existing circumference or phase definitions, or introduce an API.
+
+[Canonical AMG symbol extension](https://github.com/RDM3DC/canonical-core/blob/a48d648a5f6387ae9512f027520c84869c34535f/docs/amg-symbol-registry-v1.md) · [AMG01–06 research record and corrected negative results](https://github.com/RDM3DC/Groks-Matrix-PI_a/blob/29c20648f56035a9bb7132895998fc9c1534b029/README.md). AMG05: 10/10 restricted smooth-near-repeat checks; AMG06 corrected: 6/9, zero successful recoveries in 192 probes, all three efficiency/generalization targets failed. These are synthetic scalar solver results, not new geometry or physics.
